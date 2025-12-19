@@ -32,3 +32,4 @@ Q: Can I view the SBOM in a human-readable format? A: Yes, you can upload any JS
 - Archive Maintainer: @[Name/Team]
 - Security Compliance: @[Name/Team]
 - Slack Channel: #sec-ops-sbom
+[Octo-Orgz_my-first-project_a981f3.json](https://github.com/user-attachments/files/24254721/Octo-Orgz_my-first-project_a981f3.json)
